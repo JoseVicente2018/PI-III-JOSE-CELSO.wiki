@@ -12,7 +12,7 @@ O objetivo deste trabalho é desenvolver um software usando óculos de realidade
 
 
 # Objetivos específicos
-> Estudar o funcionamento do óculos de realidade virtual (leitura do manual);
+Estudar o funcionamento do óculos de realidade virtual (leitura do manual);
 Conectar o óculos de realidade virtual ao computador;
 Realizar a integração do óculos de realidade virtual com o ambiente de desenvolvimento Unity;
 Identificar e testar softwares já desenvolvidos baseados no Unity que fazem uso do óculos de realidade virtual;
