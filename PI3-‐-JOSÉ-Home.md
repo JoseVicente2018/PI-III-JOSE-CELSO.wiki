@@ -14,14 +14,19 @@ O objetivo deste trabalho é desenvolver um software usando óculos de realidade
 
 # Objetivos específicos
 Estudar o funcionamento do óculos de realidade virtual (leitura do manual);
+
 Conectar o óculos de realidade virtual ao computador;
+
 Realizar a integração do óculos de realidade virtual com o ambiente de desenvolvimento Unity;
+
 Identificar e testar softwares já desenvolvidos baseados no Unity que fazem uso do óculos de realidade virtual;
+
 Desenvolver um software no Unity (a ser definido) usando o óculos de realidade virtual com a função hand tracking;
+
 Documentar todos os procedimentos (conexão, configuração, calibração, comunicação, codificação, bibliotecas necessárias, carregamento, cuidados necessários, limpeza, armazenamento, etc).
 
 # Metodologia
- descreva a metodologia de desenvolvimento destacando quais são as etapas
+
 
 # Cronograma
 crie um projeto no GitHub discriminando as ações e o período em que as mesmas serão realizadas
