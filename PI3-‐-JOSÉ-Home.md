@@ -37,12 +37,12 @@ De forma a alcançar o objetivo geral, ao acumular o conhecimento base de sua fu
 # Cronograma
 Projeto no GitHub discriminando as ações e o período em que as mesmas serão realizadas
 
-Clique [aqui](https://github.com/users/JoseVicente2018/projects/1/settings/access) para acessar o cronograma.
+Clique [aqui](https://github.com/users/JoseVicente2018/projects/1) para acessar o cronograma.
 
 # Lista de materiais
 Lista dos materiais que serão necessários para a execução do projeto
  
-> utilize preço médio do mercado mesmo que não seja necessário comprar
+Utilize preço médio do mercado mesmo que não seja necessário comprar
 
 | Item | Descrição | Unidade | Valor Unitário | Quantidade | Total |
 | ---- | ------------- | --- | ------------- | ------------- | ------------- |
